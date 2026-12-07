@@ -43,6 +43,7 @@ async function loadMessages() {
 }
 
 loadMessages();
+setInterval(loadMessages, 3000);
 
 form.addEventListener('submit', async (e) => {
    e.preventDefault();
